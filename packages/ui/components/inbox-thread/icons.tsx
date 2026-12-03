@@ -335,6 +335,28 @@ function ownMark(host: string | null | undefined): React.ReactNode | null {
           <path d="M17.6 8.4A6.6 6.6 0 1 0 18.6 12H12.6" />
         </svg>
       );
+    case 'copilot-cli':
+    case 'copilot':
+      // GitHub Copilot: a plain letter C, drawn here (no brand asset in the repo).
+      return (
+        <svg className="ib-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M18 7.6A6.6 6.6 0 1 0 18 16.4" />
+        </svg>
+      );
+    case 'kimi':
+      // Kimi: a plain letter K, drawn here (no brand asset in the repo).
+      return (
+        <svg className="ib-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M7.5 4.5v15 M17 4.5 7.5 13 M11 10.6l6.5 8.9" />
+        </svg>
+      );
+    case 'oh-my-pi':
+      // Oh My Pi: an omega ("oh my"), drawn here, so it does not pass for Pi's own mark.
+      return (
+        <svg className="ib-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M3.5 19.5H8.5V17.6A7 7 0 1 1 15.5 17.6V19.5H20.5" />
+        </svg>
+      );
     default:
       return null;
   }
